@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1300" viewBox="0 0 1900 1300"><style>
+ text{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle}
+ .t{fill:#fff;font-size:16px;font-weight:700} .k{fill:#e8eef6;font-size:12px}
+ .d{fill:#fff;font-size:12.5px} .r{fill:#333;font-size:12px}
+ .h1{font-size:24px;font-weight:700;text-anchor:start;fill:#111} .h2{font-size:14px;text-anchor:start;fill:#555}
+ .lg{font-size:12px;text-anchor:start;fill:#333} .fr{font-size:14px;font-weight:700;text-anchor:start;fill:#666}
+</style><rect width="1900" height="1300" fill="white"/><text x="30" y="42" class="h1">C4 — Nível 2: Diagrama de Containers · Pipeline de Canhotos</text><text x="30" y="66" class="h2">Processos, armazenamento e conexões (protocolo e autenticação nas setas). Todo HTTPS com certificado conferido · nov/2026</text><rect x="380" y="225" width="1180" height="855" rx="14" fill="none" stroke="#444" stroke-width="2" stroke-dasharray="10,6"/><text x="1180" y="1066" class="fr">Pipeline de Canhotos [Sistema avaliado]</text><rect x="400" y="245" width="630" height="815" rx="10" fill="#f3f6fa" stroke="#9db4cf"/><text x="418" y="1046" class="fr" style="fill:#3b5a80">PC Windows do operador (estação de trabalho)</text><rect x="1060" y="245" width="390" height="660" rx="10" fill="#f6f6f6" stroke="#c9c9c9"/><text x="1078" y="892" class="fr" style="fill:#666">Nuvem (n8n self-hosted + Google)</text><circle cx="710.0" cy="73" r="26" fill="#08427b"/>
+<rect x="595" y="95" width="230" height="80" rx="12" fill="#08427b"/>
+<text x="710.0" y="121" class="t">Operador</text>
+<text x="710.0" y="140" class="k">[Pessoa]</text>
+<text x="710.0" y="163" class="d">Inicia pelo VS Code / .bat</text><circle cx="1590.0" cy="73" r="26" fill="#08427b"/>
+<rect x="1470" y="95" width="240" height="80" rx="12" fill="#08427b"/>
+<text x="1590.0" y="121" class="t">Analista de operações</text>
+<text x="1590.0" y="140" class="k">[Pessoa]</text>
+<text x="1590.0" y="163" class="d">Trata a aba Pendentes_Robo</text><rect x="545" y="275" width="330" height="95" rx="12" fill="#438dd5"/>
+<text x="710.0" y="301" class="t">Orquestrador</text>
+<text x="710.0" y="320" class="k">[Python · pipeline.py]</text>
+<text x="710.0" y="343" class="d">Etapas em paralelo, vigia de travamento,</text>
+<text x="710.0" y="360" class="d">log central e linha do Painel</text><rect x="420" y="455" width="280" height="130" rx="12" fill="#438dd5"/>
+<text x="560.0" y="481" class="t">Validador de canhotos</text>
+<text x="560.0" y="500" class="k">[Python · Selenium/Chrome]</text>
+<text x="560.0" y="523" class="d">Lê a fila e baixa os docs;</text>
+<text x="560.0" y="540" class="d">regras em código decidem;</text>
+<text x="560.0" y="557" class="d">consulta o TMS e APROVA</text><rect x="730" y="455" width="280" height="130" rx="12" fill="#438dd5"/>
+<text x="870.0" y="481" class="t">Bot de pagamentos</text>
+<text x="870.0" y="500" class="k">[Python · Selenium/Chrome]</text>
+<text x="870.0" y="523" class="d">Baixa relatórios, cruza</text>
+<text x="870.0" y="540" class="d">NF + CT-e + embarcador e</text>
+<text x="870.0" y="557" class="d">PAGA o saldo no TMS</text><path d="M420,702 a90.0,12 0 0,0 180,0 v126 a90.0,12 0 0,1 -180,0 z" fill="#2e6aa8"/><ellipse cx="510.0" cy="702" rx="90.0" ry="12" fill="#5b8fc7"/>
+<text x="510.0" y="720" class="t">Banco + dossiês</text>
+<text x="510.0" y="739" class="k">[SQLite + arquivos]</text>
+<text x="510.0" y="762" class="d">canhotos.db, fotos/PDF</text>
+<text x="510.0" y="779" class="d">dos canhotos</text>
+<text x="510.0" y="796" class="d">(apaga após 90 dias)</text><path d="M620,702 a90.0,12 0 0,0 180,0 v126 a90.0,12 0 0,1 -180,0 z" fill="#2e6aa8"/><ellipse cx="710.0" cy="702" rx="90.0" ry="12" fill="#5b8fc7"/>
+<text x="710.0" y="720" class="t">Logs e relatórios</text>
+<text x="710.0" y="739" class="k">[Arquivos locais]</text>
+<text x="710.0" y="762" class="d">central.log, conferência</text>
+<text x="710.0" y="779" class="d">.xlsx (apaga após 90 d);</text>
+<text x="710.0" y="796" class="d">downloads: a cada rodada</text><path d="M820,702 a85.0,12 0 0,0 170,0 v126 a85.0,12 0 0,1 -170,0 z" fill="#2e6aa8"/><ellipse cx="905.0" cy="702" rx="85.0" ry="12" fill="#5b8fc7"/>
+<text x="905.0" y="720" class="t">Segredos + sessões</text>
+<text x="905.0" y="739" class="k">[Cofre do SO + perfis]</text>
+<text x="905.0" y="762" class="d">senhas e tokens no</text>
+<text x="905.0" y="779" class="d">cofre de credenciais;</text>
+<text x="905.0" y="796" class="d">cookies no Chrome</text><rect x="1080" y="275" width="350" height="115" rx="12" fill="#438dd5"/>
+<text x="1255.0" y="301" class="t">Workflow &quot;Canhoto - Leitor IA&quot;</text>
+<text x="1255.0" y="320" class="k">[n8n self-hosted]</text>
+<text x="1255.0" y="343" class="d">Webhook leitor → Gemini; webhook registro</text>
+<text x="1255.0" y="360" class="d">→ Sheets e alerta. Auth: header X-Token</text><rect x="1190" y="520" width="240" height="115" rx="12" fill="#438dd5"/>
+<text x="1310.0" y="546" class="t">API fila de pagamentos</text>
+<text x="1310.0" y="565" class="k">[Google Apps Script (web app)]</text>
+<text x="1310.0" y="588" class="d">get_pendentes, update_status,</text>
+<text x="1310.0" y="605" class="d">inserir novas / rejeitadas</text><path d="M1080,712 a175.0,12 0 0,0 350,0 v136 a175.0,12 0 0,1 -350,0 z" fill="#2e6aa8"/><ellipse cx="1255.0" cy="712" rx="175.0" ry="12" fill="#5b8fc7"/>
+<text x="1255.0" y="730" class="t">Planilhas Google</text>
+<text x="1255.0" y="749" class="k">[Google Sheets]</text>
+<text x="1255.0" y="772" class="d">CANHOTOS PENDENTES: Log_Canhotos,</text>
+<text x="1255.0" y="789" class="d">Pendentes_Robo, Painel</text>
+<text x="1255.0" y="806" class="d">Pagamentos: Fila_Pagamentos,</text>
+<text x="1255.0" y="823" class="d">Fila_Rejeitados</text><rect x="20" y="445" width="210" height="115" rx="12" fill="#8a8a8a"/>
+<text x="125.0" y="471" class="t">Portal de comprovantes</text>
+<text x="125.0" y="490" class="k">[Externo (SaaS)]</text>
+<text x="125.0" y="513" class="d">Fila de validação e</text>
+<text x="125.0" y="530" class="d">relatório de aprovados</text><rect x="420" y="1135" width="260" height="100" rx="12" fill="#8a8a8a"/>
+<text x="550.0" y="1161" class="t">TMS</text>
+<text x="550.0" y="1180" class="k">[Externo (TMS do fornecedor)]</text>
+<text x="550.0" y="1203" class="d">Consulta da viagem</text>
+<text x="550.0" y="1220" class="d">e pagamento do saldo</text><rect x="760" y="1135" width="260" height="100" rx="12" fill="#8a8a8a"/>
+<text x="890.0" y="1161" class="t">BI — relatório de viagens</text>
+<text x="890.0" y="1180" class="k">[Interno (BI)]</text>
+<text x="890.0" y="1203" class="d">Relatório de viagens (CSV)</text><rect x="1640" y="275" width="240" height="115" rx="12" fill="#8a8a8a"/>
+<text x="1760.0" y="301" class="t">Google Gemini API</text>
+<text x="1760.0" y="320" class="k">[Externo (IA generativa)]</text>
+<text x="1760.0" y="343" class="d">Flash-Lite / Flash:</text>
+<text x="1760.0" y="360" class="d">lê imagem e PDF</text><rect x="1640" y="700" width="240" height="100" rx="12" fill="#8a8a8a"/>
+<text x="1760.0" y="726" class="t">Gmail</text>
+<text x="1760.0" y="745" class="k">[Externo (Google)]</text>
+<text x="1760.0" y="768" class="d">Alerta de rodada</text>
+<text x="1760.0" y="785" class="d">com problema</text><polyline points="710,175 710.0,261.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="710,273 716.0,261.0 704.0,261.0" fill="#555"/><rect x="663.05" y="216" width="93.89999999999999" height="19" fill="white" opacity="0.95"/><text x="710" y="228" class="r">inicia (.bat)</text><polyline points="620,370 567.0301639570251,443.27493985944847" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="560,453 571.8926940273009,446.79002183796104 562.1676338867494,439.7598578809359" fill="#555"/><rect x="543.95" y="406" width="56.1" height="19" fill="white" opacity="0.95"/><text x="572" y="418" class="r">executa</text><polyline points="800,370 862.2635664040773,443.82680016483454" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="870,453 866.85016632166,439.9585833668732 857.6769664864946,447.6950169627959" fill="#555"/><rect x="829.95" y="406" width="56.1" height="19" fill="white" opacity="0.95"/><text x="858" y="418" class="r">executa</text><polyline points="420,505 244.0,505.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="232,505 244.0,511.0 244.0,499.0" fill="#555"/><rect x="243.0" y="513" width="138.0" height="34" fill="white" opacity="0.95"/><text x="312" y="525" class="r">lê fila, baixa docs,</text><text x="312" y="540" class="r">APROVA (Selenium)</text><polyline points="940,455 940,432 320,432 320,470 244.0,470.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="232,470 244.0,476.0 244.0,464.0" fill="#555"/><rect x="375.8" y="425" width="188.4" height="19" fill="white" opacity="0.95"/><text x="470" y="437" class="r">exporta aprovados (Selenium)</text><polyline points="500,585 500.0,676.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="500,688 506.0,676.0 494.0,676.0" fill="#555"/><rect x="462.5" y="628" width="75.0" height="19" fill="white" opacity="0.95"/><text x="500" y="640" class="r">grava / lê</text><polyline points="610,585 610.0,1121.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="610,1133 616.0,1121.0 604.0,1121.0" fill="#555"/><rect x="569.35" y="988" width="81.3" height="34" fill="white" opacity="0.95"/><text x="610" y="1000" class="r">consulta NF</text><text x="610" y="1015" class="r">(Selenium)</text><polyline points="810,585 810,1105 660,1105 660.0,1121.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="660,1133 666.0,1121.0 654.0,1121.0" fill="#555"/><rect x="766.2" y="988" width="87.6" height="34" fill="white" opacity="0.95"/><text x="810" y="1000" class="r">PAGA o saldo</text><text x="810" y="1015" class="r">(Selenium)</text><polyline points="1000,585 1000.0,1121.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1000,1133 1006.0,1121.0 994.0,1121.0" fill="#555"/><rect x="962.5" y="928" width="75.0" height="34" fill="white" opacity="0.95"/><text x="1000" y="940" class="r">baixa CSV</text><text x="1000" y="955" class="r">(Selenium)</text><polyline points="875,315 1066.0,315.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1078,315 1066.0,309.0 1066.0,321.0" fill="#555"/><rect x="893.4" y="288" width="163.2" height="19" fill="white" opacity="0.95"/><text x="975" y="300" class="r">painel — HTTPS + X-Token</text><polyline points="690,585 690,650 1045,650 1045,360 1066.0,360.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1078,360 1066.0,354.0 1066.0,366.0" fill="#555"/><rect x="765.8" y="638" width="188.4" height="34" fill="white" opacity="0.95"/><text x="860" y="650" class="r">foto/PDF p/ leitura e resumo</text><text x="860" y="665" class="r">do ciclo — HTTPS + X-Token</text><polyline points="1010,560 1176.0,560.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1188,560 1176.0,554.0 1176.0,566.0" fill="#555"/><rect x="1037.3" y="576" width="125.39999999999999" height="34" fill="white" opacity="0.95"/><text x="1100" y="588" class="r">fila de pagamentos</text><text x="1100" y="603" class="r">HTTPS + token</text><polyline points="1130,390 1130.0,686.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1130,698 1136.0,686.0 1124.0,686.0" fill="#555"/><rect x="1064.15" y="448" width="131.7" height="34" fill="white" opacity="0.95"/><text x="1130" y="460" class="r">grava abas</text><text x="1130" y="475" class="r">(credencial Google)</text><polyline points="1310,635 1310.0,686.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1310,698 1316.0,686.0 1304.0,686.0" fill="#555"/><rect x="1272.5" y="656" width="75.0" height="19" fill="white" opacity="0.95"/><text x="1310" y="668" class="r">lê / grava</text><polyline points="1430,330 1626.0,330.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1638,330 1626.0,324.0 1626.0,336.0" fill="#555"/><rect x="1481.75" y="304" width="106.5" height="19" fill="white" opacity="0.95"/><text x="1535" y="316" class="r">API key — HTTPS</text><polyline points="1430,375 1600,375 1600,750 1626.0,750.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1638,750 1626.0,744.0 1626.0,756.0" fill="#555"/><rect x="1575.1" y="548" width="49.8" height="19" fill="white" opacity="0.95"/><text x="1600" y="560" class="r">alerta</text><polyline points="1590,175 1590,210 1490,210 1490,780 1444.0,780.0" fill="none" stroke="#555" stroke-width="1.6"/><polygon points="1432,780 1444.0,786.0 1444.0,774.0" fill="#555"/><rect x="1417.85" y="458" width="144.29999999999998" height="19" fill="white" opacity="0.95"/><text x="1490" y="470" class="r">lê / trata pendências</text><text x="30" y="1150" class="fr">Legenda</text><rect x="30" y="1162" width="18" height="14" rx="3" fill="#08427b"/><text x="56" y="1174" class="lg">Pessoa</text><rect x="30" y="1186" width="18" height="14" rx="3" fill="#438dd5"/><text x="56" y="1198" class="lg">Container do sistema</text><rect x="30" y="1210" width="18" height="14" rx="3" fill="#2e6aa8"/><text x="56" y="1222" class="lg">Armazenamento</text><rect x="30" y="1234" width="18" height="14" rx="3" fill="#8a8a8a"/><text x="56" y="1246" class="lg">Sistema externo</text></svg>

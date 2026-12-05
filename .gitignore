@@ -1,0 +1,54 @@
+# ── Segredos e configuração local ───────────────────────────────────────────
+.env
+.ENV
+.env.*
+!.env.exemplo
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# ── Dados gerados pelo robô (dado pessoal: nome, CPF, assinatura, placa) ────
+dados/
+dossies/
+perfis/
+perfil_robo_*/
+logs/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.lock
+
+# ── Planilhas, relatórios e documentos baixados ─────────────────────────────
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.html
+!docs/**/*.svg
+
+# ── Estado do bot de pagamentos ─────────────────────────────────────────────
+parcelas_vistas_hoje.json
+pagamentos_pendentes.json
+ultimo_ciclo.json
+*.tmp
+
+# ── Python ──────────────────────────────────────────────────────────────────
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ── Editor / SO ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

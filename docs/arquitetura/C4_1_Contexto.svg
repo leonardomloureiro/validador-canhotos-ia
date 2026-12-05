@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000"><style>
+ text{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle}
+ .t{fill:#fff;font-size:16px;font-weight:700} .k{fill:#e8eef6;font-size:12px}
+ .d{fill:#fff;font-size:12.5px} .r{fill:#333;font-size:12px}
+ .h1{font-size:24px;font-weight:700;text-anchor:start;fill:#111} .h2{font-size:14px;text-anchor:start;fill:#555}
+ .lg{font-size:12px;text-anchor:start;fill:#333} .fr{font-size:14px;font-weight:700;text-anchor:start;fill:#666}
+</style><rect width="1500" height="1000" fill="white"/><text x="30" y="42" class="h1">C4 — Nível 1: Diagrama de Contexto · Pipeline de Canhotos</text><text x="30" y="66" class="h2">Validação automática de canhotos (Portal de comprovantes) + pagamento de saldo de frete (TMS) — transportadora, nov/2026</text><circle cx="210.0" cy="118" r="26" fill="#08427b"/>
+<rect x="90" y="140" width="240" height="90" rx="12" fill="#08427b"/>
+<text x="210.0" y="166" class="t">Motorista / Transportador</text>
+<text x="210.0" y="185" class="k">[Pessoa externa]</text>
+<text x="210.0" y="208" class="d">Envia a foto do canhoto,</text>
+<text x="210.0" y="225" class="d">ticket ou CT-e no portal</text><circle cx="750.0" cy="118" r="26" fill="#08427b"/>
+<rect x="630" y="140" width="240" height="90" rx="12" fill="#08427b"/>
+<text x="750.0" y="166" class="t">Operador</text>
+<text x="750.0" y="185" class="k">[Pessoa interna]</text>
+<text x="750.0" y="208" class="d">Inicia e acompanha o robô</text>
+<text x="750.0" y="225" class="d">no PC; ajusta regras</text><circle cx="1290.0" cy="118" r="26" fill="#08427b"/>
+<rect x="1170" y="140" width="240" height="90" rx="12" fill="#08427b"/>
+<text x="1290.0" y="166" class="t">Analista de operações</text>
+<text x="1290.0" y="185" class="k">[Pessoa interna]</text>
+<text x="1290.0" y="208" class="d">Resolve o que o robô devolve</text>
+<text x="1290.0" y="225" class="d">(aba Pendentes_Robo)</text><rect x="550" y="420" width="400" height="130" rx="12" fill="#1168bd"/>
+<text x="750.0" y="446" class="t">Pipeline de Canhotos</text>
+<text x="750.0" y="465" class="k">[Sistema de software (RPA + IA)]</text>
+<text x="750.0" y="488" class="d">Valida canhotos no portal com leitura por IA,</text>
+<text x="750.0" y="505" class="d">confere no TMS, aprova e paga o saldo do frete;</text>
+<text x="750.0" y="522" class="d">registra tudo e avisa quando dá problema</text><rect x="60" y="400" width="290" height="110" rx="12" fill="#8a8a8a"/>
+<text x="205.0" y="426" class="t">Portal de comprovantes</text>
+<text x="205.0" y="445" class="k">[Sistema externo (fornecedor SaaS)]</text>
+<text x="205.0" y="468" class="d">Fila de validação de comprovantes;</text>
+<text x="205.0" y="485" class="d">exportação de aprovados</text><rect x="60" y="640" width="290" height="110" rx="12" fill="#8a8a8a"/>
+<text x="205.0" y="666" class="t">TMS</text>
+<text x="205.0" y="685" class="k">[Sistema externo (TMS)]</text>
+<text x="205.0" y="708" class="d">Consulta da viagem por NF;</text>
+<text x="205.0" y="725" class="d">lançamento e pagamento do saldo</text><rect x="390" y="800" width="290" height="100" rx="12" fill="#8a8a8a"/>
+<text x="535.0" y="826" class="t">BI — relatório de viagens</text>
+<text x="535.0" y="845" class="k">[Sistema interno (BI)]</text>
+<text x="535.0" y="868" class="d">Relatório de viagens (CSV)</text><rect x="1150" y="400" width="300" height="110" rx="12" fill="#8a8a8a"/>
+<text x="1300.0" y="426" class="t">Google Workspace</text>
+<text x="1300.0" y="445" class="k">[Sistema externo (SaaS)]</text>
+<text x="1300.0" y="468" class="d">Planilhas (filas, log, painel),</text>
+<text x="1300.0" y="485" class="d">Apps Script, Gmail (alertas)</text><rect x="1150" y="640" width="300" height="110" rx="12" fill="#8a8a8a"/>
+<text x="1300.0" y="666" class="t">Google Gemini API</text>
+<text x="1300.0" y="685" class="k">[Sistema externo (IA generativa)]</text>
+<text x="1300.0" y="708" class="d">Lê a imagem/PDF e devolve</text>
+<text x="1300.0" y="725" class="d">NF, CT-e, motorista e placas</text><rect x="820" y="800" width="290" height="100" rx="12" fill="#8a8a8a"/>
+<text x="965.0" y="826" class="t">n8n (self-hosted)</text>
+<text x="965.0" y="845" class="k">[Plataforma de automação]</text>
+<text x="965.0" y="868" class="d">Hospeda os webhooks</text>
+<text x="965.0" y="885" class="d">do leitor e do registro</text><line x1="210" y1="230" x2="200.7130236798106" y2="386.0212021791822" stroke="#555" stroke-width="1.6"/><polygon points="200,398 206.7024225902195,386.3777140190875 194.72362476940168,385.6646903392769" fill="#555"/><rect x="145.6" y="295.0" width="118.80000000000001" height="34" fill="white" opacity="0.92"/><text x="205.0" y="307.0" class="r">Envia comprovante</text><text x="205.0" y="322.0" class="r">(app/portal)</text><line x1="750" y1="230" x2="750.0" y2="406.0" stroke="#555" stroke-width="1.6"/><polygon points="750,418 756.0,406.0 744.0,406.0" fill="#555"/><rect x="671.4" y="305.0" width="157.20000000000002" height="34" fill="white" opacity="0.92"/><text x="750.0" y="317.0" class="r">Inicia (VS Code / .bat)</text><text x="750.0" y="332.0" class="r">lê logs e resumo</text><line x1="1290" y1="230" x2="1299.2869763201895" y2="386.0212021791822" stroke="#555" stroke-width="1.6"/><polygon points="1300,398 1305.2763752305984,385.6646903392769 1293.2975774097806,386.3777140190875" fill="#555"/><rect x="1222.8" y="295.0" width="144.4" height="34" fill="white" opacity="0.92"/><text x="1295.0" y="307.0" class="r">Lê e trata pendências</text><text x="1295.0" y="322.0" class="r">(Google Sheets)</text><line x1="550" y1="470" x2="363.9847246558412" y2="460.60528912403237" stroke="#555" stroke-width="1.6"/><polygon points="352,460 363.682080093825,466.59765145195297 364.2873692178574,454.61292679611176" fill="#555"/><rect x="356.4" y="418.0" width="189.20000000000002" height="34" fill="white" opacity="0.92"/><text x="451.0" y="430.0" class="r">Lê a fila, baixa documentos,</text><text x="451.0" y="445.0" class="r">aprova (Selenium/HTTPS)</text><line x1="560" y1="540" x2="361.95505297143296" y2="673.2994835769201" stroke="#555" stroke-width="1.6"/><polygon points="352,680 365.3053111829729,678.2770100626366 358.604794759893,668.3219570912037" fill="#555"/><rect x="393.4" y="591.0" width="125.2" height="34" fill="white" opacity="0.92"/><text x="456.0" y="603.0" class="r">Consulta NF e PAGA</text><text x="456.0" y="618.0" class="r">(Selenium/HTTPS)</text><line x1="650" y1="552" x2="564.1229783751623" y2="786.7305257745561" stroke="#555" stroke-width="1.6"/><polygon points="560,798 569.7577154878843,788.7920149621373 558.4882412624404,784.6690365869749" fill="#555"/><rect x="519.2" y="663.0" width="131.60000000000002" height="19" fill="white" opacity="0.92"/><text x="585.0" y="675.0" class="r">Baixa relatório CSV</text><line x1="950" y1="470" x2="1136.015275344159" y2="460.60528912403237" stroke="#555" stroke-width="1.6"/><polygon points="1148,460 1135.7126307821427,454.61292679611176 1136.3179199061751,466.59765145195297" fill="#555"/><rect x="960.8" y="418.0" width="176.4" height="34" fill="white" opacity="0.92"/><text x="1049.0" y="430.0" class="r">Lê/grava filas e painel</text><text x="1049.0" y="445.0" class="r">(HTTPS: Apps Script + n8n)</text><line x1="950" y1="540" x2="959.5352327030162" y2="786.0090037378184" stroke="#555" stroke-width="1.6"/><polygon points="960,798 965.530730834107,785.7766200893265 953.5397345719254,786.2413873863103" fill="#555"/><rect x="942.0" y="650.0" width="106.0" height="34" fill="white" opacity="0.92"/><text x="995.0" y="662.0" class="r">Envia documento</text><text x="995.0" y="677.0" class="r">(HTTPS + token)</text><line x1="1040" y1="800" x2="1188.5060845773462" y2="755.4481746267961" stroke="#555" stroke-width="1.6"/><polygon points="1200,752 1186.7819972639481,749.7012169154692 1190.2301718907443,761.195132338123" fill="#555"/><rect x="1043.8" y="767.0" width="112.4" height="34" fill="white" opacity="0.92"/><text x="1100.0" y="779.0" class="r">Envia imagem/PDF</text><text x="1100.0" y="794.0" class="r">(API key)</text><text x="30" y="930" class="fr">Legenda</text><rect x="30" y="942" width="18" height="14" rx="3" fill="#08427b"/><text x="56" y="954" class="lg">Pessoa</text><rect x="30" y="966" width="18" height="14" rx="3" fill="#1168bd"/><text x="56" y="978" class="lg">O sistema avaliado</text><text x="260" y="930" class="fr"> </text><rect x="260" y="942" width="18" height="14" rx="3" fill="#8a8a8a"/><text x="286" y="954" class="lg">Sistema externo ao avaliado</text></svg>

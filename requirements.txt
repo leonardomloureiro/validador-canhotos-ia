@@ -1,0 +1,7 @@
+# O que o código importa de fato (src/). Python 3.10+.
+selenium>=4.6        # 4.6+ gerencia o chromedriver sozinho (sem webdriver_manager)
+requests>=2.31       # n8n, Apps Script e download dos documentos com a sessão
+python-dotenv>=1.0   # .env (só configurações; segredos ficam no cofre)
+keyring>=25          # cofre de credenciais do sistema operacional
+truststore>=0.10     # HTTPS conferido com os certificados do sistema (proxy corporativo)
+openpyxl>=3.1        # relatório do portal (.xlsx) e planilha de conferência
